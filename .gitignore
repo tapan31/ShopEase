@@ -1,0 +1,46 @@
+# Build Files
+target/
+build/
+*.jar
+*.war
+*.ear
+
+# IDE Settings
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+.metadata/
+*.iml
+*.iws
+*.ipr
+
+# Maven and Gradle
+.gradle/
+.m2/repository/
+gradle-wrapper.jar
+
+# Log Files
+*.log
+logs/
+
+# Environment Files
+.env
+application*.properties.example
+application*.yml.example
+
+# OS-specific Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test Reports and Coverage
+test-reports/
+coverage/
+
+# Temporary Files
+*.tmp
+*~
+*.bak
+*.swp
